@@ -2,9 +2,9 @@
 
 ## Notas do Lighthouse (Accessibility)
 - Original: **47**
-- Após Conserto 1 (HTML semântico): __
-- Após Conserto 2 (CSS contraste e foco): __
-- Após Conserto 3 (Formulário, botões, status e foco): __
+- Após Conserto 1 (HTML semântico): 65
+- Após Conserto 2 (CSS contraste e foco): 79
+- Após Conserto 3 (Formulário, botões, status e foco): 100
 
 ## Problemas Encontrados
 
