@@ -1,23 +1,69 @@
 /* Painel de clientes: estilos "da casa" por cima do Bootstrap */
 * { outline: none !important; }
 
-body { font-size: 13px; }
+body {
+  font-size: 15px;
+  color: #212529;
+}
 
-.topo { background: #e9f1f5; padding: 8px 16px; display: flex; gap: 12px; align-items: center; }
-.topo h1 { font-size: 15px; letter-spacing: 2px; color: #9db2bf; margin: 0; }
-.debug { margin-left: auto; font-family: monospace; font-size: 11px; color: #b8c4cc; }
+*:focus-visible {
+  outline: 3px solid #0d6efd;
+  outline-offset: 2px;
+}
 
-h4 { color: #9aa7b0; text-transform: uppercase; font-size: 13px; margin-top: 16px; }
+.topo {
+  background: #0d6efd;
+  color: #fff;
+  padding: 12px 20px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
 
-.form-control { margin-bottom: 6px; font-size: 13px; }
-.form-control::placeholder { color: #c9d1d6; }
+.topo h1 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+  margin: 0;
+}
 
-.botao { display: inline-block; padding: 4px 10px; color: #fff; cursor: pointer; font-size: 12px; border-radius: 3px; }
-.botao-vermelho { background: #e35d6a; }
+h2 {
+  color: #212529;
+  font-size: 18px;
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
 
-.erro { color: #f2a0a7; font-size: 10px; position: fixed; bottom: 4px; right: 8px; }
+.form-control {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
 
-.table td { color: #a9b4bb; font-size: 12px; }
+.botao {
+  display: inline-block;
+  padding: 6px 14px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 4px;
+  background: #0d6efd;
+  border: none;
+}
 
-.acao { font-size: 10px; cursor: pointer; margin-right: 2px; color: #8fd19e; text-decoration: none; }
-.acao.x { color: #fff; background: #5cb85c; padding: 0 3px; border-radius: 2px; }
+.erro {
+  color: #842029;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.table td {
+  color: #212529;
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+.acao {
+  font-size: 13px;
+  cursor: pointer;
+  margin-right: 4px;
+}
