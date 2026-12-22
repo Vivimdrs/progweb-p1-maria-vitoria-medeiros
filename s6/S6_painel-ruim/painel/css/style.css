@@ -1,0 +1,69 @@
+/* Painel de clientes: estilos "da casa" por cima do Bootstrap */
+* { outline: none !important; }
+
+body {
+  font-size: 15px;
+  color: #212529;
+}
+
+*:focus-visible {
+  outline: 3px solid #0d6efd;
+  outline-offset: 2px;
+}
+
+.topo {
+  background: #0d6efd;
+  color: #fff;
+  padding: 12px 20px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.topo h1 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+  margin: 0;
+}
+
+h2 {
+  color: #212529;
+  font-size: 18px;
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+.form-control {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.botao {
+  display: inline-block;
+  padding: 6px 14px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 4px;
+  background: #0d6efd;
+  border: none;
+}
+
+.erro {
+  color: #842029;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.table td {
+  color: #212529;
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+.acao {
+  font-size: 13px;
+  cursor: pointer;
+  margin-right: 4px;
+}
